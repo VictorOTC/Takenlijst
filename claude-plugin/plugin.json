@@ -1,9 +1,0 @@
-{
-  "name": "takenlijst",
-  "version": "0.1.0",
-  "description": "Zijpaneel met projecttaken per fase: voortgang, subtaken, criteria, zoeken, filters en links naar het gesprek",
-  "types": "./types/index.d.ts",
-  "author": {
-    "name": "VictorOTC"
-  }
-}

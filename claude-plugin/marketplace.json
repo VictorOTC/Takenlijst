@@ -1,5 +1,0 @@
-{
-  "name": "takenlijst",
-  "owner": { "name": "VictorOTC" },
-  "plugins": [{ "name": "takenlijst", "source": "./" }]
-}
